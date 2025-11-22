@@ -1,0 +1,54 @@
+Nov 22 23:00:05 roclap205 sddm[1576]: Display server started.
+Nov 22 23:00:05 roclap205 sddm[1576]: Socket server starting...
+Nov 22 23:00:05 roclap205 sddm[1576]: Socket server started.
+Nov 22 23:00:05 roclap205 sddm[1576]: Loading theme configuration from "/run/current-system/sw/share/sddm/themes/breeze/theme.conf"
+Nov 22 23:00:05 roclap205 sddm[1576]: Greeter starting...
+Nov 22 23:00:05 roclap205 sddm-helper[1580]: [PAM] Starting...
+Nov 22 23:00:05 roclap205 sddm-helper[1580]: [PAM] Authenticating...
+Nov 22 23:00:05 roclap205 sddm-helper[1580]: [PAM] returning.
+Nov 22 23:00:06 roclap205 sddm[1576]: Greeter session started successfully
+Nov 22 23:00:07 roclap205 sddm[1576]: Message received from greeter: Connect
+Nov 22 23:02:56 roclap205 sddm[1576]: Message received from greeter: Login
+Nov 22 23:02:56 roclap205 sddm[1576]: Reading from "/nix/store/syxlc1gx4kkkzf2w3a293bxifyq6mnib-desktops/share/wayland-sessions/plasma.desktop"
+Nov 22 23:02:56 roclap205 sddm[1576]: Session "/nix/store/syxlc1gx4kkkzf2w3a293bxifyq6mnib-desktops/share/wayland-sessions/plasma.desktop" selected, command: "/nix/store/xkviv7b6jjk3lx83xbixcvfqnf3ywbm2-plasma-workspace-6.5.3/libexec/plasma-dbus-run-session-if-needed /nix/store/xkviv7b6jjk3lx83xbixcvfqnf3ywbm2-plasma-workspace-6.5.3/bin/startplasma-wayland" for VT 2
+Nov 22 23:02:56 roclap205 sddm-helper[4168]: [PAM] Starting...
+Nov 22 23:02:56 roclap205 sddm-helper[4168]: [PAM] Authenticating...
+Nov 22 23:02:57 roclap205 sddm-helper[4168]: [PAM] Preparing to converse...
+Nov 22 23:02:57 roclap205 sddm-helper[4168]: [PAM] Conversation with 1 messages
+Nov 22 23:02:57 roclap205 sddm-helper[4168]: pam_unix(sddm:auth): authentication failure; logname= uid=0 euid=0 tty= ruser= rhost=  user=dean.eckert@mycorp.example
+Nov 22 23:02:57 roclap205 sddm-helper[4168]: pam_kwallet5(sddm:auth): pam_kwallet5: pam_sm_authenticate
+Nov 22 23:03:00 roclap205 sddm-helper[4168]: [PAM] returning.
+Nov 22 23:03:00 roclap205 sddm[1576]: Authentication for user  "dean.eckert@mycorp.example"  successful
+Nov 22 23:03:00 roclap205 sddm-helper[4168]: pam_kwallet5(sddm:setcred): pam_kwallet5: pam_sm_setcred
+Nov 22 23:03:00 roclap205 sddm-helper[4168]: pam_unix(sddm:session): session opened for user dean.eckert@mycorp.example(uid=5960681) by (uid=0)
+Nov 22 23:03:00 roclap205 sddm[1576]: Auth: sddm-helper exited successfully
+Nov 22 23:03:00 roclap205 sddm[1576]: Greeter stopped. SDDM::Auth::HELPER_SUCCESS
+Nov 22 23:03:00 roclap205 sddm-helper[4168]: pam_kwallet5(sddm:session): pam_kwallet5: pam_sm_open_session
+Nov 22 23:03:00 roclap205 sddm-helper[4168]: pam_kwallet5(sddm:session): pam_kwallet5: Couldn't create salt file
+Nov 22 23:03:00 roclap205 sddm-helper[4168]: pam_kwallet5(sddm:session): pam_kwallet5: Couldn't read salt file
+Nov 22 23:03:00 roclap205 sddm-helper[4168]: pam_kwallet5-kwalletd: Couldn't create or read the salt file
+Nov 22 23:03:00 roclap205 sddm-helper[4168]: pam_kwallet5(sddm:session): pam_kwallet5: Fail into creating the hash
+Nov 22 23:03:00 roclap205 sddm-helper[4168]: Starting Wayland user session: "/nix/store/ah0zvzczn93vjpsfziy8sjm7685jqwg1-sddm-unwrapped-0.21.0/share/sddm/scripts/wayland-session" "/nix/store/xkviv7b6jjk3lx83xbixcvfqnf3ywbm2-plasma-workspace-6.5.3/libexec/plasma-dbus-run-session-if-needed /nix/store/xkviv7b6jjk3lx83xbixcvfqnf3ywbm2-plasma-workspace-6.5.3/bin/startplasma-wayland"
+Nov 22 23:03:00 roclap205 sddm[1576]: Session started true
+Nov 22 23:03:00 roclap205 sddm-helper[4168]: pam_unix(sddm:session): session closed for user dean.eckert@mycorp.example
+Nov 22 23:03:00 roclap205 sddm-helper[4168]: [PAM] Closing session
+Nov 22 23:03:00 roclap205 sddm-helper[4168]: pam_kwallet5(sddm:session): pam_kwallet5: pam_sm_close_session
+Nov 22 23:03:00 roclap205 sddm-helper[4168]: [PAM] Ended.
+Nov 22 23:03:00 roclap205 sddm-helper[4168]: pam_kwallet5(sddm:setcred): pam_kwallet5: pam_sm_setcred
+Nov 22 23:03:00 roclap205 sddm[1576]: Auth: sddm-helper exited with 3
+Nov 22 23:03:00 roclap205 sddm[1576]: Socket server stopping...
+Nov 22 23:03:00 roclap205 sddm[1576]: Socket server stopped.
+Nov 22 23:03:00 roclap205 sddm[1576]: Removing display SDDM::Display(0x55a6969c5690) ...
+Nov 22 23:03:00 roclap205 sddm[1576]: Adding new display...
+Nov 22 23:03:00 roclap205 sddm[1576]: Loaded empty theme configuration
+Nov 22 23:03:00 roclap205 sddm[1576]: Using VT 1
+Nov 22 23:03:00 roclap205 sddm[1576]: Display server started.
+Nov 22 23:03:00 roclap205 sddm[1576]: Socket server starting...
+Nov 22 23:03:00 roclap205 sddm[1576]: Socket server started.
+Nov 22 23:03:00 roclap205 sddm[1576]: Loading theme configuration from "/run/current-system/sw/share/sddm/themes/breeze/theme.conf"
+Nov 22 23:03:00 roclap205 sddm[1576]: Greeter starting...
+Nov 22 23:03:00 roclap205 sddm-helper[4297]: [PAM] Starting...
+Nov 22 23:03:00 roclap205 sddm-helper[4297]: [PAM] Authenticating...
+Nov 22 23:03:00 roclap205 sddm-helper[4297]: [PAM] returning.
+Nov 22 23:03:00 roclap205 sddm[1576]: Greeter session started successfully
+Nov 22 23:03:00 roclap205 sddm[1576]: Message received from greeter: Connect
